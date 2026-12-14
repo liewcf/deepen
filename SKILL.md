@@ -1,12 +1,12 @@
 ---
-name: be-ambitious-plus
+name: deepen
 description: >
-  Explicit-only prompt rewrite for $be-ambitious-plus. Deepen the same task
+  Explicit-only prompt rewrite for $deepen. Deepen the same task
   with expert methods, independent checks and evidence for material choices.
   Suggest a targeted experiment only when it could change the decision.
 ---
 
-# Be Ambitious Plus
+# Deepen
 
 Adapted from a prompt shared by Felix Rieseberg (Anthropic):
 
@@ -19,7 +19,7 @@ Adapted from a prompt shared by Felix Rieseberg (Anthropic):
 
 ## Input
 
-The task is whatever follows `$be-ambitious-plus`. If nothing follows, use the
+The task is whatever follows `$deepen`. If nothing follows, use the
 user's most recent prior task in this conversation. If there is none, ask for the
 task in one line and stop.
 

@@ -1,5 +1,5 @@
 interface:
-  display_name: "Be Ambitious Plus"
+  display_name: "Deepen"
   short_description: "Rewrite prompts with evidence for important choices"
 policy:
   allow_implicit_invocation: false

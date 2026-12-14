@@ -1,4 +1,4 @@
-# Be Ambitious Plus
+# Deepen
 
 A Codex skill that rewrites your prompt while keeping your goal, scope and
 voice. It explains what an expert would do, which primary sources and methods
@@ -7,24 +7,24 @@ prompt. The skill waits for you to ask before doing the work.
 
 ## Install
 
-Download the [main branch ZIP](https://github.com/liewcf/be-ambitious-plus/archive/refs/heads/main.zip).
-Extract it, rename the folder to `be-ambitious-plus` and place it in
-`~/.agents/skills/`. The file `~/.agents/skills/be-ambitious-plus/SKILL.md`
+Download the [main branch ZIP](https://github.com/liewcf/deepen/archive/refs/heads/main.zip).
+Extract it, rename the folder to `deepen` and place it in
+`~/.agents/skills/`. The file `~/.agents/skills/deepen/SKILL.md`
 should now exist. Open a new Codex session.
 
 ## Use
 
-Invoke the skill explicitly with `$be-ambitious-plus`.
+Invoke the skill explicitly with `$deepen`.
 
 ```text
-$be-ambitious-plus Which local CSV parser is faster without changing the output?
+$deepen Which local CSV parser is faster without changing the output?
 ```
 
 ```text
-$be-ambitious-plus Find out why checkout slowed down using only the supplied logs. Read-only.
+$deepen Find out why checkout slowed down using only the supplied logs. Read-only.
 ```
 
-## What Plus adds
+## What Deepen adds
 
 The rewritten prompt asks the agent to use existing evidence first. If an
 important choice remains open, it asks for the smallest permitted test that
@@ -57,6 +57,6 @@ The credit links pin the original source revisions. Last reviewed
    explicit invocation and rewrite-only behaviour for a useful experiment,
    personal taste, read-only work, sufficient evidence and a blocked test.
 3. Show the diff, complete proposed `SKILL.md`, test results and effects on
-   Plus. Wait for owner approval before applying, committing, pushing or
+   Deepen. Wait for owner approval before applying, committing, pushing or
    installing. Record accepted and skipped changes in the commit message.
    Update the last reviewed commit and keep the original credit links fixed.
